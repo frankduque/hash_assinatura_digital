@@ -1,0 +1,7 @@
+# Dependências para os exemplos de Hash e Assinatura Digital
+
+# Biblioteca para criptografia e assinatura digital
+cryptography
+rich
+streamlit
+qrcode[pil]>=41.0.0
